@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Viral UI Reels Studio — Generate 9:16 Animated UI Reels Locally ($0/month)</title>
+  <meta name="description" content="Turn 4-beat JSON scripts into 9:16 animated UI Reels locally with Remotion, Edge-TTS neural voiceovers, word-by-word captions, 8 CC0 1.0 UI SFX, and -16 LUFS 48 kHz FFmpeg audio mastering." />
+  <meta property="og:title" content="Viral UI Reels Studio — Local 9:16 Animated UI Reels Generator" />
+  <meta property="og:description" content="Stop paying $79/mo in SaaS video subscriptions. Generate cursor-driven UI demo Reels, karaoke captions, and 48 kHz voiceovers locally on your machine." />
+  <meta property="og:type" content="website" />
+  <style>
+    :root {
+      --bg: #0b0d14;
+      --surface: #121622;
+      --surface-2: #191f30;
+      --border: rgba(255, 255, 255, 0.1);
+      --text: #f3f5f9;
+      --muted: #a6b0c3;
+      --accent: #facc15;
+      --accent-dark: #0b0d14;
+      --primary: #6366f1;
+      --primary-hover: #4f46e5;
+      --green: #34d399;
+      --max: 1040px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top center, #181f38 0%, var(--bg) 52%);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px 0;
+      border-bottom: 1px solid var(--border);
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      font-weight: 800;
+      font-size: 1.1rem;
+      letter-spacing: -0.02em;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .brand-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 3px;
+      background: var(--accent);
+      display: inline-block;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+    .nav-links a:hover { color: var(--text); }
+    .hero {
+      padding: 64px 0 48px;
+      text-align: center;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(250, 204, 21, 0.14);
+      border: 1px solid rgba(250, 204, 21, 0.35);
+      color: var(--accent);
+      font-size: 0.85rem;
+      font-weight: 700;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 22px;
+    }
+    h1 {
+      font-size: clamp(2.1rem, 4.5vw, 3.35rem);
+      line-height: 1.12;
+      letter-spacing: -0.03em;
+      max-width: 820px;
+      margin: 0 auto 20px;
+    }
+    .highlight { color: var(--accent); }
+    .subhead {
+      font-size: 1.12rem;
+      color: var(--muted);
+      max-width: 680px;
+      margin: 0 auto 32px;
+    }
+    .cta-row {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-bottom: 24px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 14px 24px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.98rem;
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary {
+      background: var(--accent);
+      color: var(--accent-dark);
+    }
+    .btn-secondary {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+    .trust-note {
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-bottom: 26px;
+    }
+    .badge-slot {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-top: 8px;
+    }
+    section { padding: 48px 0; border-top: 1px solid var(--border); }
+    h2 {
+      font-size: 1.75rem;
+      letter-spacing: -0.02em;
+      margin-bottom: 12px;
+      text-align: center;
+    }
+    .section-lead {
+      text-align: center;
+      color: var(--muted);
+      max-width: 640px;
+      margin: 0 auto 32px;
+      font-size: 0.98rem;
+    }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+    }
+    .card h3 {
+      font-size: 1.08rem;
+      margin-bottom: 8px;
+      color: var(--text);
+    }
+    .card p { font-size: 0.93rem; color: var(--muted); }
+    .compare {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+    }
+    table { width: 100%; border-collapse: collapse; text-align: left; }
+    th, td { padding: 15px 18px; border-bottom: 1px solid var(--border); font-size: 0.94rem; }
+    th { background: var(--surface-2); color: var(--text); font-weight: 700; }
+    tr:last-child td { border-bottom: none; }
+    .good { color: var(--green); font-weight: 600; }
+    .code-box {
+      background: #080a0f;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.85rem;
+      color: #cbd5e1;
+      overflow-x: auto;
+      margin-top: 16px;
+    }
+    .lead-box {
+      background: linear-gradient(135deg, rgba(99, 102, 241, 0.16), rgba(250, 204, 21, 0.08));
+      border: 1px solid rgba(99, 102, 241, 0.35);
+      border-radius: 16px;
+      padding: 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+    .lead-box h3 { font-size: 1.35rem; margin-bottom: 6px; }
+    .lead-box p { color: var(--muted); max-width: 560px; font-size: 0.95rem; }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 32px 0 48px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a href="#top" class="brand"><span class="brand-dot"></span>Viral UI Reels Studio</a>
+      <nav class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#ffmpeg-fix">48 kHz Fix</a>
+        <a href="#free-planner">Free 2027 Planner</a>
+        <a href="https://github.com/sarvansharma9653-jpg/viral-ui-reels-starter" target="_blank" rel="noopener">GitHub Starter</a>
+        <a href="https://sarvan20.gumroad.com/l/viral-ui-reels-studio" target="_blank" rel="noopener" style="color: var(--accent); font-weight: 700;">Get Studio ($20.30)</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" style="border-top: none;">
+        <div class="pill">Launch Code: LAUNCH30 — 30% OFF ($20.30 Today)</div>
+        <h1>Generate <span class="highlight">9:16 Animated UI Reels</span> Locally for $0/month</h1>
+        <p class="subhead">
+          Convert plain 4-beat JSON scripts into cursor-driven SaaS demo Reels with Microsoft Edge neural voiceovers, 100ns word-boundary karaoke captions, 8 CC0 1.0 UI sound effects, and -16 LUFS 48 kHz broadcast audio — zero recurring cloud subscriptions.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://sarvan20.gumroad.com/l/viral-ui-reels-studio" target="_blank" rel="noopener">
+            Get Full Studio ($20.30 w/ LAUNCH30)
+          </a>
+          <a class="btn btn-secondary" href="https://youtube.com/shorts/EXpijohQKcU" target="_blank" rel="noopener">
+            Watch 22s Sample Short
+          </a>
+          <a class="btn btn-secondary" href="https://github.com/sarvansharma9653-jpg/viral-ui-reels-starter" target="_blank" rel="noopener">
+            Free GitHub Starter
+          </a>
+        </div>
+        <p class="trust-note">
+          One-time purchase ($29 regular, $20.30 with LAUNCH30) • Commercial Client License Included • 7-Day Money-Back Guarantee
+        </p>
+        <div class="badge-slot">
+          <a href="https://fazier.com" target="_blank"><img src="https://fazier.com/api/v1//public/badges/launch_badges.svg?badge_type=featured&theme=light" width=250 alt="Fazier badge" /></a>
+        </div>
+      </section>
+
+      <section id="features">
+        <h2>Everything Included in the Local Video Pipeline</h2>
+        <p class="section-lead">Built for solo founders, dev-tool makers, and agencies tired of monthly per-minute rendering limits.</p>
+        <div class="grid-3">
+          <div class="card">
+            <h3>Remotion 9:16 UI Component</h3>
+            <p>Full source for <code>EditorialUIReel.jsx</code>: animated browser cards, cursor-click ripples, metric counters, and smooth 30 fps MP4 rendering.</p>
+          </div>
+          <div class="card">
+            <h3>Edge-TTS + Karaoke Captions</h3>
+            <p>Automated <code>render.mjs</code> captures exact <code>100ns</code> WordBoundary timestamps from neural TTS and renders highlighted yellow-pill captions plus <code>.srt</code>.</p>
+          </div>
+          <div class="card">
+            <h3>8 CC0 UI SFX + Broadcast Audio</h3>
+            <p>Bundled click, whoosh, chime, and bass-hit <code>.ogg</code> files mastered automatically to <code>-16 LUFS</code> at <code>48 kHz</code> with safe headroom.</p>
+          </div>
+          <div class="card">
+            <h3>30 Viral 4-Beat Hook Templates</h3>
+            <p>Ready JSON presets structured around Hook, UI Workflow Proof, Value Anchor, and Clear CTA for Shorts, Reels, and X.</p>
+          </div>
+          <div class="card">
+            <h3>Commercial Client License</h3>
+            <p>Use rendered videos across unlimited personal channels or client promo deliverables without attribution fees or watermarks.</p>
+          </div>
+          <div class="card">
+            <h3>Open-Source Fixes Included</h3>
+            <p>Uses ephemeral port binding (avoiding <code>localhost:3000</code> collisions) and fixes FFmpeg <code>loudnorm</code> 96 kHz metallic ringing.</p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Monthly Cloud Stack vs. Local Studio</h2>
+        <p class="section-lead">Own the code and render directly on Windows, macOS, or Linux.</p>
+        <div class="compare">
+          <table>
+            <thead>
+              <tr>
+                <th>Capability</th>
+                <th>Typical Cloud Video Stack (~$79/mo)</th>
+                <th>Viral UI Reels Studio ($29 One-Time)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Voiceover + Word Sync</td>
+                <td>Per-character monthly credits</td>
+                <td class="good">$0/mo local Edge-TTS WordBoundary engine</td>
+              </tr>
+              <tr>
+                <td>UI Cursor Animations</td>
+                <td>Manual keyframing in timeline editors</td>
+                <td class="good">Automated 4-beat JSON-to-Remotion preset</td>
+              </tr>
+              <tr>
+                <td>Audio Mastering</td>
+                <td>Manual normalization or tinny exports</td>
+                <td class="good">Automatic -16 LUFS, 48 kHz AAC pipeline</td>
+              </tr>
+              <tr>
+                <td>Long-Term Cost</td>
+                <td>$948/year recurring</td>
+                <td class="good">$20.30 once with code LAUNCH30</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="ffmpeg-fix">
+        <h2>Free Open-Source Fix: Why FFmpeg <code>loudnorm</code> Sounds Metallic</h2>
+        <p class="section-lead">Included free in our GitHub starter repository: force <code>aresample=48000</code> right after <code>loudnorm</code> so AAC encoders do not lock onto 96 kHz internal upsampling.</p>
+        <div class="code-box">ffmpeg -y -i input.mp4 -c:v copy \<br>&nbsp;&nbsp;-af "loudnorm=I=-16:TP=-4.5:LRA=11,aresample=48000" \<br>&nbsp;&nbsp;-ar 48000 -c:a aac -b:a 192k output_mastered.mp4</div>
+      </section>
+
+      <section id="free-planner">
+        <div class="lead-box">
+          <div>
+            <h3>Free Bonus ($0+): 2026–2027 Digital Creator &amp; Business Planner</h3>
+            <p>Grab the 19-page hyperlinked A4 PDF + Notion/Google Sheets CSV tracker with a 30-day Reels Launch Sprint board and 5 copy-paste hooks completely free.</p>
+          </div>
+          <a class="btn btn-primary" href="https://sarvan20.gumroad.com/l/2026-2027-creator-planner" target="_blank" rel="noopener">
+            Download Free Planner ($0+)
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div>
+        <strong>Viral UI Reels Studio</strong> • Built for indie founders &amp; video creators.<br />
+        <a href="https://sarvan20.gumroad.com/l/viral-ui-reels-studio" target="_blank" rel="noopener">Gumroad Store</a> ·
+        <a href="https://github.com/sarvansharma9653-jpg/viral-ui-reels-starter" target="_blank" rel="noopener">GitHub Repo</a> ·
+        <a href="https://sarvan20.gumroad.com/l/2026-2027-creator-planner" target="_blank" rel="noopener">Free 2027 Planner</a>
+      </div>
+      <div>
+        <a href="https://fazier.com" target="_blank"><img src="https://fazier.com/api/v1//public/badges/launch_badges.svg?badge_type=launched&theme=light" width=120 alt="Launched on Fazier badge" /></a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

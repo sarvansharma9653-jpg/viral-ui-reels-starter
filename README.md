@@ -1,5 +1,9 @@
 # Viral UI Reels Starter (Free Local $0/mo Workflow + FFmpeg 48kHz Fix)
 
+<a href="https://fazier.com" target="_blank"><img src="https://fazier.com/api/v1//public/badges/launch_badges.svg?badge_type=featured&theme=light" width="250" alt="Fazier badge" /></a>
+
+- **Live Landing Page:** https://sarvansharma9653-jpg.github.io/viral-ui-reels-starter/
+
 A free open-source starter sample for builders and creators automating **9:16 animated UI Reels & YouTube Shorts** locally with **Remotion + Edge-TTS + FFmpeg** ($0/month software fees).
 
 > **Want the complete plug-and-play studio?**
