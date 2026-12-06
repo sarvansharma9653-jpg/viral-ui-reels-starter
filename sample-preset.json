@@ -1,0 +1,27 @@
+{
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+5%",
+  "aspectRatio": "9:16",
+  "scenes": [
+    {
+      "stepLabel": "// 00 · the hook",
+      "headline": "Stop Paying $79/mo?",
+      "narration": "Everyone asks how creators make crisp animated UI reels without expensive editing subscriptions."
+    },
+    {
+      "stepLabel": "// step 2 · the workflow",
+      "headline": "Drop Your Script JSON",
+      "narration": "Step one, edit one simple JSON file with your four short hooks, headline, and product features."
+    },
+    {
+      "stepLabel": "// step 3 · cost breakdown",
+      "headline": "Replace Monthly SaaS",
+      "narration": "Node and Remotion render smooth UI cards while FFmpeg masters every frame to minus sixteen LUFS."
+    },
+    {
+      "stepLabel": "// step 4 · download now",
+      "headline": "Build Unlimited Reels",
+      "narration": "Download the complete template pack from the link in bio and launch your first faceless reel today."
+    }
+  ]
+}
