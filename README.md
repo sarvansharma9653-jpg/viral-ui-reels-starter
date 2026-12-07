@@ -6,10 +6,10 @@
 
 A free open-source starter sample for builders and creators automating **9:16 animated UI Reels & YouTube Shorts** locally with **Remotion + Edge-TTS + FFmpeg** ($0/month software fees).
 
-> **Want the complete plug-and-play studio?**
-> Grab [**Viral UI Reels Studio**](https://sarvan20.gumroad.com/l/viral-ui-reels-studio) (`$29` one-time — use code **`LAUNCH30`** for **30% OFF**): includes the full `EditorialUIReel.jsx` React/Remotion component, automated `render.mjs` word-boundary engine, **30 viral 4-beat hooks**, **8 verified CC0 1.0 UI sound effects**, Quick Start guide, and Commercial Client License.
+> **Want the complete plug-and-play UI Video Agent + 50 UGC Ad Prompts?**
+> Grab [**UI Video Agent + 50 UGC Ad Prompts**](https://sarvan20.gumroad.com/l/viral-ui-reels-studio) (`$12` one-time): includes the full **UI Video Agent Setup Guide**, standalone `EditorialUIReel.jsx` React/Remotion component, automated `render.mjs` word-boundary engine, **50 ready-made UGC ad prompts (JSON + Text)**, **30 viral 4-beat hooks**, **8 verified CC0 1.0 UI sound effects**, and **3 Free Bonus Digital Bundles**.
 >
-> **Bonus Freebie ($0+):** Download the [**19-Page 2026–2027 Digital Creator & Business Planner + Notion CSV**](https://sarvan20.gumroad.com/l/2026-2027-creator-planner).
+> **3 Free Bonus Bundles ($0+):** [2026–2027 Planner Bundle](https://sarvan20.gumroad.com/l/gyluy) · [Premium All-in-One Bundle](https://sarvan20.gumroad.com/l/kpbmp) · [6000+ Kids Worksheets](https://sarvan20.gumroad.com/l/ljaark)
 
 ---
 
@@ -67,7 +67,9 @@ Check [`sample-preset.json`](./sample-preset.json) for the 4-beat Hook → UI Wo
 
 ---
 
-## Full Pro Kit & Free 2027 Planner
+## Full Kit & 3 Free Bonus Bundles ($12 One-Time)
 
-- **Full Studio Kit (30% OFF w/ `LAUNCH30`):** https://sarvan20.gumroad.com/l/viral-ui-reels-studio
-- **Free 2026–2027 Digital Creator Planner (PDF + CSV):** https://sarvan20.gumroad.com/l/2026-2027-creator-planner
+- **UI Video Agent + 50 UGC Ad Prompts (`$12`):** https://sarvan20.gumroad.com/l/viral-ui-reels-studio
+- **Free Bonus #1 — 2026–2027 Life & Business Planner (PLR + MRR):** https://sarvan20.gumroad.com/l/gyluy
+- **Free Bonus #2 — Premium All-in-One Bundle:** https://sarvan20.gumroad.com/l/kpbmp
+- **Free Bonus #3 — Mega Kids Learning Bundle (6000+ Worksheets):** https://sarvan20.gumroad.com/l/ljaark

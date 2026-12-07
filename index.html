@@ -3,98 +3,122 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Viral UI Reels Studio — Generate 9:16 Animated UI Reels Locally ($0/month)</title>
-  <meta name="description" content="Turn 4-beat JSON scripts into 9:16 animated UI Reels locally with Remotion, Edge-TTS neural voiceovers, word-by-word captions, 8 CC0 1.0 UI SFX, and -16 LUFS 48 kHz FFmpeg audio mastering." />
-  <meta property="og:title" content="Viral UI Reels Studio — Local 9:16 Animated UI Reels Generator" />
-  <meta property="og:description" content="Stop paying $79/mo in SaaS video subscriptions. Generate cursor-driven UI demo Reels, karaoke captions, and 48 kHz voiceovers locally on your machine." />
+  <title>UI Video Agent + 50 UGC Ad Prompts ($12 Kit + 3 Free Bonus Bundles)</title>
+  <meta name="description" content="Set up your own local UI Video Agent + get 50 ready-made UGC Ad Video Prompts (JSON + Text), 13 live UI Motion & UGC video demos, and 3 free digital bonus bundles for $12 one-time." />
+  <meta property="og:title" content="UI Video Agent + 50 UGC Ad Prompts ($12 Launch Offer)" />
+  <meta property="og:description" content="Complete UI Video Agent Setup Guide, Remotion 9:16 engine, 50 JSON + Text UGC Ad Prompts, and 3 Free Bonus Bundles." />
   <meta property="og:type" content="website" />
   <style>
     :root {
-      --bg: #0b0d14;
-      --surface: #121622;
-      --surface-2: #191f30;
+      --bg: #080a10;
+      --surface: #111521;
+      --surface-2: #171d2e;
       --border: rgba(255, 255, 255, 0.1);
-      --text: #f3f5f9;
-      --muted: #a6b0c3;
+      --border-strong: rgba(250, 204, 21, 0.35);
+      --text: #f8fafc;
+      --muted: #a1acc2;
       --accent: #facc15;
-      --accent-dark: #0b0d14;
-      --primary: #6366f1;
-      --primary-hover: #4f46e5;
+      --accent-ink: #090b10;
+      --brand: #e85d2a;
       --green: #34d399;
-      --max: 1040px;
+      --max: 1120px;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
     body {
       font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: radial-gradient(circle at top center, #181f38 0%, var(--bg) 52%);
+      background:
+        radial-gradient(ellipse 80% 45% at 50% 0%, rgba(232, 93, 42, 0.16), transparent 60%),
+        radial-gradient(ellipse 65% 40% at 85% 10%, rgba(250, 204, 21, 0.1), transparent 55%),
+        var(--bg);
       color: var(--text);
       line-height: 1.6;
       -webkit-font-smoothing: antialiased;
     }
     a { color: inherit; text-decoration: none; }
-    .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+    button { font: inherit; cursor: pointer; }
+    .wrap { max-width: var(--max); margin: 0 auto; padding: 0 22px; }
+
+    /* Header */
     header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      backdrop-filter: blur(12px);
+      background: rgba(8, 10, 16, 0.85);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding: 20px 0;
-      border-bottom: 1px solid var(--border);
+      padding: 14px 0;
       gap: 16px;
       flex-wrap: wrap;
     }
     .brand {
-      font-weight: 800;
-      font-size: 1.1rem;
-      letter-spacing: -0.02em;
       display: flex;
       align-items: center;
       gap: 10px;
+      font-weight: 800;
+      font-size: 1.02rem;
+      letter-spacing: -0.02em;
     }
-    .brand-dot {
+    .brand-mark {
       width: 12px;
       height: 12px;
       border-radius: 3px;
       background: var(--accent);
-      display: inline-block;
+      box-shadow: 0 0 14px rgba(250, 204, 21, 0.6);
     }
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 20px;
-      font-size: 0.92rem;
+      gap: 18px;
+      font-size: 0.9rem;
       color: var(--muted);
+      flex-wrap: wrap;
     }
     .nav-links a:hover { color: var(--text); }
+    .nav-cta {
+      background: var(--accent);
+      color: var(--accent-ink) !important;
+      font-weight: 800;
+      padding: 8px 15px;
+      border-radius: 8px;
+    }
+
+    /* Hero */
     .hero {
-      padding: 64px 0 48px;
+      padding: 58px 0 46px;
       text-align: center;
     }
-    .pill {
+    .eyebrow {
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      background: rgba(250, 204, 21, 0.14);
-      border: 1px solid rgba(250, 204, 21, 0.35);
+      background: rgba(250, 204, 21, 0.12);
+      border: 1px solid var(--border-strong);
       color: var(--accent);
-      font-size: 0.85rem;
+      font-size: 0.84rem;
       font-weight: 700;
       padding: 6px 14px;
       border-radius: 999px;
-      margin-bottom: 22px;
+      margin-bottom: 20px;
     }
     h1 {
-      font-size: clamp(2.1rem, 4.5vw, 3.35rem);
-      line-height: 1.12;
+      font-size: clamp(2.1rem, 4.6vw, 3.45rem);
+      line-height: 1.1;
       letter-spacing: -0.03em;
-      max-width: 820px;
-      margin: 0 auto 20px;
+      max-width: 880px;
+      margin: 0 auto 18px;
     }
     .highlight { color: var(--accent); }
     .subhead {
-      font-size: 1.12rem;
+      font-size: 1.1rem;
       color: var(--muted);
-      max-width: 680px;
-      margin: 0 auto 32px;
+      max-width: 720px;
+      margin: 0 auto 28px;
     }
     .cta-row {
       display: flex;
@@ -102,58 +126,195 @@
       align-items: center;
       gap: 14px;
       flex-wrap: wrap;
-      margin-bottom: 24px;
+      margin-bottom: 20px;
     }
     .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
+      gap: 8px;
       padding: 14px 24px;
       border-radius: 10px;
       font-weight: 700;
       font-size: 0.98rem;
-      transition: transform 0.15s ease, background 0.15s ease;
+      border: 1px solid transparent;
+      transition: transform 0.14s ease, border-color 0.14s ease, background 0.14s ease;
     }
     .btn:hover { transform: translateY(-1px); }
     .btn-primary {
       background: var(--accent);
-      color: var(--accent-dark);
+      color: var(--accent-ink);
+      box-shadow: 0 10px 26px rgba(250, 204, 21, 0.22);
     }
     .btn-secondary {
       background: var(--surface-2);
-      border: 1px solid var(--border);
+      border-color: var(--border);
       color: var(--text);
     }
-    .trust-note {
+    .btn-secondary:hover { border-color: rgba(255, 255, 255, 0.28); }
+    .trust-strip {
+      display: flex;
+      justify-content: center;
+      gap: 18px;
+      flex-wrap: wrap;
       font-size: 0.88rem;
       color: var(--muted);
-      margin-bottom: 26px;
+      margin-bottom: 22px;
     }
-    .badge-slot {
+    .trust-strip span strong { color: var(--green); }
+    .badge-row {
       display: flex;
       justify-content: center;
       align-items: center;
-      gap: 16px;
+      gap: 14px;
       flex-wrap: wrap;
-      margin-top: 8px;
     }
-    section { padding: 48px 0; border-top: 1px solid var(--border); }
+
+    /* Sections */
+    section { padding: 54px 0; border-top: 1px solid var(--border); }
     h2 {
-      font-size: 1.75rem;
-      letter-spacing: -0.02em;
-      margin-bottom: 12px;
+      font-size: clamp(1.55rem, 3vw, 2.15rem);
+      letter-spacing: -0.025em;
       text-align: center;
+      margin-bottom: 10px;
     }
     .section-lead {
       text-align: center;
       color: var(--muted);
-      max-width: 640px;
+      max-width: 680px;
       margin: 0 auto 32px;
       font-size: 0.98rem;
     }
+
+    /* Video Showcase Grid */
+    .filter-tabs {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 26px;
+    }
+    .tab-btn {
+      padding: 10px 18px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      font-weight: 700;
+      font-size: 0.9rem;
+    }
+    .tab-btn.active {
+      background: var(--accent);
+      color: var(--accent-ink);
+      border-color: var(--accent);
+    }
+    .video-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(255px, 1fr));
+      gap: 20px;
+    }
+    .reel-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .reel-card.hidden { display: none; }
+    .reel-frame {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 9 / 16;
+      background: #05070c;
+      overflow: hidden;
+    }
+    .reel-thumb {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: brightness(0.84);
+      transition: transform 0.25s ease;
+    }
+    .reel-card:hover .reel-thumb { transform: scale(1.02); }
+    .reel-overlay {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 14px;
+      background: linear-gradient(180deg, rgba(8,10,16,0.55) 0%, rgba(8,10,16,0.08) 45%, rgba(8,10,16,0.82) 100%);
+    }
+    .reel-pill {
+      align-self: flex-start;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+      background: rgba(17, 21, 33, 0.88);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: var(--accent);
+    }
+    .reel-pill.ugc { color: #38bdf8; }
+    .play-trigger {
+      margin: auto;
+      width: 62px;
+      height: 62px;
+      border-radius: 50%;
+      border: 2px solid rgba(255, 255, 255, 0.9);
+      background: rgba(8, 10, 16, 0.72);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.25rem;
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+    .play-trigger:hover {
+      transform: scale(1.08);
+      background: var(--accent);
+      color: var(--accent-ink);
+      border-color: var(--accent);
+    }
+    .reel-frame iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .reel-meta {
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      flex: 1;
+      justify-content: space-between;
+    }
+    .reel-meta h3 {
+      font-size: 0.96rem;
+      line-height: 1.35;
+      color: var(--text);
+    }
+    .reel-links {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+    .reel-links a { color: var(--accent); font-weight: 600; }
+
+    /* Value Stack / Features */
     .grid-3 {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
       gap: 18px;
     }
     .card {
@@ -162,50 +323,196 @@
       border-radius: 14px;
       padding: 24px;
     }
-    .card h3 {
-      font-size: 1.08rem;
-      margin-bottom: 8px;
-      color: var(--text);
+    .card-badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 10px;
+      letter-spacing: 0.04em;
     }
-    .card p { font-size: 0.93rem; color: var(--muted); }
-    .compare {
-      background: var(--surface);
+    .card h3 { font-size: 1.08rem; margin-bottom: 8px; }
+    .card p { font-size: 0.92rem; color: var(--muted); }
+    code {
+      background: rgba(255, 255, 255, 0.08);
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-size: 0.84em;
+      color: #fde68a;
+    }
+
+    /* Prompt JSON Preview */
+    .prompt-split {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+      align-items: stretch;
+    }
+    .code-box {
+      background: #06080d;
       border: 1px solid var(--border);
       border-radius: 14px;
-      overflow: hidden;
-    }
-    table { width: 100%; border-collapse: collapse; text-align: left; }
-    th, td { padding: 15px 18px; border-bottom: 1px solid var(--border); font-size: 0.94rem; }
-    th { background: var(--surface-2); color: var(--text); font-weight: 700; }
-    tr:last-child td { border-bottom: none; }
-    .good { color: var(--green); font-weight: 600; }
-    .code-box {
-      background: #080a0f;
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 18px;
+      padding: 20px;
       font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: 0.85rem;
+      font-size: 0.83rem;
       color: #cbd5e1;
       overflow-x: auto;
-      margin-top: 16px;
+      white-space: pre-wrap;
+      line-height: 1.55;
     }
-    .lead-box {
-      background: linear-gradient(135deg, rgba(99, 102, 241, 0.16), rgba(250, 204, 21, 0.08));
-      border: 1px solid rgba(99, 102, 241, 0.35);
+
+    /* 3 Free Bonus Products */
+    .bonus-card {
+      background: linear-gradient(160deg, rgba(250, 204, 21, 0.08), var(--surface) 45%);
+      border: 1px solid rgba(250, 204, 21, 0.28);
       border-radius: 16px;
-      padding: 32px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .free-tag {
+      align-self: flex-start;
+      background: rgba(52, 211, 153, 0.15);
+      border: 1px solid rgba(52, 211, 153, 0.45);
+      color: var(--green);
+      font-size: 0.78rem;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+    .bonus-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 14px;
+      border-radius: 8px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      font-weight: 700;
+      font-size: 0.88rem;
+      color: var(--text);
+    }
+    .bonus-link:hover { border-color: var(--accent); color: var(--accent); }
+
+    /* Talking-Head Face Showcase (Testimonials Style Format) */
+    .face-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .face-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .face-header {
       display: flex;
       align-items: center;
-      justify-content: space-between;
-      gap: 24px;
-      flex-wrap: wrap;
+      gap: 14px;
     }
-    .lead-box h3 { font-size: 1.35rem; margin-bottom: 6px; }
-    .lead-box p { color: var(--muted); max-width: 560px; font-size: 0.95rem; }
+    .face-avatar {
+      width: 62px;
+      height: 62px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--accent);
+      background: var(--surface-2);
+      flex-shrink: 0;
+    }
+    .face-name { font-weight: 800; font-size: 1rem; }
+    .face-role { font-size: 0.82rem; color: var(--accent); font-weight: 600; }
+    .face-quote {
+      font-size: 0.93rem;
+      color: #dce3f0;
+      background: var(--surface-2);
+      border-left: 3px solid var(--accent);
+      padding: 12px 14px;
+      border-radius: 0 10px 10px 0;
+    }
+    .face-watch {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--accent);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* Final Pricing Offer Box */
+    .offer-box {
+      background: linear-gradient(135deg, rgba(232, 93, 42, 0.16), rgba(250, 204, 21, 0.08));
+      border: 1px solid var(--border-strong);
+      border-radius: 20px;
+      padding: 36px 28px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 28px;
+      align-items: center;
+    }
+    .offer-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 0.95rem;
+      color: #e2e8f0;
+    }
+    .offer-price-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+      text-align: center;
+    }
+    .big-price {
+      font-size: 3.1rem;
+      font-weight: 900;
+      color: var(--accent);
+      line-height: 1;
+      margin: 10px 0;
+    }
+    .strike {
+      color: var(--muted);
+      text-decoration: line-through;
+      font-size: 1.15rem;
+      margin-right: 8px;
+    }
+
+    /* FAQ */
+    .faq-list {
+      max-width: 780px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    details {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 20px;
+    }
+    summary {
+      font-weight: 700;
+      cursor: pointer;
+      list-style: none;
+    }
+    details p {
+      margin-top: 10px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
     footer {
       border-top: 1px solid var(--border);
-      padding: 32px 0 48px;
+      padding: 34px 0 54px;
       display: flex;
       justify-content: space-between;
       align-items: center;
@@ -217,143 +524,537 @@
   </style>
 </head>
 <body>
-  <div class="wrap">
-    <header>
-      <a href="#top" class="brand"><span class="brand-dot"></span>Viral UI Reels Studio</a>
+  <header>
+    <div class="wrap nav-inner">
+      <a href="#top" class="brand"><span class="brand-mark"></span>UI Video Agent + 50 UGC Prompts</a>
       <nav class="nav-links">
-        <a href="#features">Features</a>
-        <a href="#ffmpeg-fix">48 kHz Fix</a>
-        <a href="#free-planner">Free 2027 Planner</a>
-        <a href="https://github.com/sarvansharma9653-jpg/viral-ui-reels-starter" target="_blank" rel="noopener">GitHub Starter</a>
-        <a href="https://sarvan20.gumroad.com/l/viral-ui-reels-studio" target="_blank" rel="noopener" style="color: var(--accent); font-weight: 700;">Get Studio ($20.30)</a>
+        <a href="#video-showcase">Live Reels &amp; UGC</a>
+        <a href="#whats-inside">What You Get</a>
+        <a href="#free-bonuses">3 Free Bonuses</a>
+        <a href="#face-showcase">Creator &amp; UGC Faces</a>
+        <a href="https://sarvan20.gumroad.com/l/viral-ui-reels-studio" target="_blank" rel="noopener" class="nav-cta">Get Kit — $12</a>
       </nav>
-    </header>
+    </div>
+  </header>
 
-    <main id="top">
-      <section class="hero" style="border-top: none;">
-        <div class="pill">Launch Code: LAUNCH30 — 30% OFF ($20.30 Today)</div>
-        <h1>Generate <span class="highlight">9:16 Animated UI Reels</span> Locally for $0/month</h1>
+  <main id="top">
+    <section class="hero" style="border-top: none;">
+      <div class="wrap">
+        <div class="eyebrow">Instant Download · $12 One-Time + 3 Free Bonus Bundles</div>
+        <h1>Set Up Your Own <span class="highlight">UI Video Agent</span> + Get <span class="highlight">50 Ready-Made UGC Ad Prompts</span></h1>
         <p class="subhead">
-          Convert plain 4-beat JSON scripts into cursor-driven SaaS demo Reels with Microsoft Edge neural voiceovers, 100ns word-boundary karaoke captions, 8 CC0 1.0 UI sound effects, and -16 LUFS 48 kHz broadcast audio — zero recurring cloud subscriptions.
+          Learn step-by-step how to automate 9:16 UI Motion Reels locally on your laptop ($0/month software cost) AND pair them with 50 copy-paste UGC Ad Video Prompts (JSON + Text) plus 3 full bonus digital bundles free.
         </p>
         <div class="cta-row">
           <a class="btn btn-primary" href="https://sarvan20.gumroad.com/l/viral-ui-reels-studio" target="_blank" rel="noopener">
-            Get Full Studio ($20.30 w/ LAUNCH30)
+            Get Full Kit + 3 Free Bonuses — $12
           </a>
-          <a class="btn btn-secondary" href="https://youtube.com/shorts/EXpijohQKcU" target="_blank" rel="noopener">
-            Watch 22s Sample Short
+          <a class="btn btn-secondary" href="#video-showcase">
+            Watch 13 Sample Reels &amp; UGC Ads
           </a>
           <a class="btn btn-secondary" href="https://github.com/sarvansharma9653-jpg/viral-ui-reels-starter" target="_blank" rel="noopener">
             Free GitHub Starter
           </a>
         </div>
-        <p class="trust-note">
-          One-time purchase ($29 regular, $20.30 with LAUNCH30) • Commercial Client License Included • 7-Day Money-Back Guarantee
-        </p>
-        <div class="badge-slot">
-          <a href="https://fazier.com" target="_blank"><img src="https://fazier.com/api/v1//public/badges/launch_badges.svg?badge_type=featured&theme=light" width=250 alt="Fazier badge" /></a>
+        <div class="trust-strip">
+          <span><strong>&#10003;</strong> Full Agent Setup Guide (JSON + SKILL.md)</span>
+          <span><strong>&#10003;</strong> 50 UGC Ad Prompts (JSON + Text)</span>
+          <span><strong>&#10003;</strong> 3 Free Bonus Bundles Included</span>
+          <span><strong>&#10003;</strong> Commercial Client License</span>
         </div>
-      </section>
+        <div class="badge-row">
+          <a href="https://fazier.com" target="_blank" rel="noopener"><img src="https://fazier.com/api/v1//public/badges/launch_badges.svg?badge_type=featured&theme=light" width="250" alt="Fazier badge" /></a>
+        </div>
+      </div>
+    </section>
 
-      <section id="features">
-        <h2>Everything Included in the Local Video Pipeline</h2>
-        <p class="section-lead">Built for solo founders, dev-tool makers, and agencies tired of monthly per-minute rendering limits.</p>
+    <section id="video-showcase">
+      <div class="wrap">
+        <h2>Real Output Examples: 6 UI Motion Reels + 7 AI UGC Ad Videos</h2>
+        <p class="section-lead">Click play on any 9:16 video straight from our shared production folder to see both UI motion workflows and talking-head UGC ad hooks in action.</p>
+
+        <div class="filter-tabs" role="tablist">
+          <button class="tab-btn active" onclick="filterReels('all', this)">All Videos (13)</button>
+          <button class="tab-btn" onclick="filterReels('ui', this)">UI Motion Reels (6)</button>
+          <button class="tab-btn" onclick="filterReels('ugc', this)">AI UGC Ad Videos (7)</button>
+        </div>
+
+        <div class="video-grid" id="reelGrid">
+          <!-- UI MOTION REELS (6) -->
+          <article class="reel-card" data-group="ui">
+            <div class="reel-frame" data-drive-id="1ulIpp6eVZTTlWqEkJc0UGBDNfGVTFcWG">
+              <img class="reel-thumb" src="https://drive.google.com/thumbnail?id=1ulIpp6eVZTTlWqEkJc0UGBDNfGVTFcWG&sz=w800" alt="Claude UI Agent Reel" loading="lazy" />
+              <div class="reel-overlay">
+                <span class="reel-pill">UI Motion Reel #1</span>
+                <button class="play-trigger" aria-label="Play video" onclick="loadDriveEmbed(this)">&#9654;</button>
+                <div style="font-size:0.78rem;color:#e2e8f0;">Claude Agent Automated UI Reel</div>
+              </div>
+            </div>
+            <div class="reel-meta">
+              <h3>Automated Claude UI Card &amp; Social Posting Workflow Reel</h3>
+              <div class="reel-links">
+                <span>MP4 · 3.5 MB</span>
+                <a href="https://drive.google.com/file/d/1ulIpp6eVZTTlWqEkJc0UGBDNfGVTFcWG/view" target="_blank" rel="noopener">Open in Drive &#8599;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="reel-card" data-group="ui">
+            <div class="reel-frame" data-drive-id="18jnluzVdc-CZl0jrXNI_JdDXZTbh9JVd">
+              <img class="reel-thumb" src="https://drive.google.com/thumbnail?id=18jnluzVdc-CZl0jrXNI_JdDXZTbh9JVd&sz=w800" alt="Fitness App UI Animation" loading="lazy" />
+              <div class="reel-overlay">
+                <span class="reel-pill">UI Motion Reel #2</span>
+                <button class="play-trigger" aria-label="Play video" onclick="loadDriveEmbed(this)">&#9654;</button>
+                <div style="font-size:0.78rem;color:#e2e8f0;">Clean Fitness App Animation</div>
+              </div>
+            </div>
+            <div class="reel-meta">
+              <h3>Step-by-Step Clean Fitness App UI Motion Reel</h3>
+              <div class="reel-links">
+                <span>MP4 · 1.0 MB</span>
+                <a href="https://drive.google.com/file/d/18jnluzVdc-CZl0jrXNI_JdDXZTbh9JVd/view" target="_blank" rel="noopener">Open in Drive &#8599;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="reel-card" data-group="ui">
+            <div class="reel-frame" data-drive-id="1Lr-RRXklVjUCEtKqUfYXvY8dGGyAZ1yG">
+              <img class="reel-thumb" src="https://drive.google.com/thumbnail?id=1Lr-RRXklVjUCEtKqUfYXvY8dGGyAZ1yG&sz=w800" alt="Static to Custom UI Motion" loading="lazy" />
+              <div class="reel-overlay">
+                <span class="reel-pill">UI Motion Reel #3</span>
+                <button class="play-trigger" aria-label="Play video" onclick="loadDriveEmbed(this)">&#9654;</button>
+                <div style="font-size:0.78rem;color:#e2e8f0;">Concept to Final UI Render</div>
+              </div>
+            </div>
+            <div class="reel-meta">
+              <h3>Bringing Static Product Mockups to Life With Custom UI Motion</h3>
+              <div class="reel-links">
+                <span>MP4 · 649 KB</span>
+                <a href="https://drive.google.com/file/d/1Lr-RRXklVjUCEtKqUfYXvY8dGGyAZ1yG/view" target="_blank" rel="noopener">Open in Drive &#8599;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="reel-card" data-group="ui">
+            <div class="reel-frame" data-drive-id="12XDWUft45d89RP-3MKvXj-v1vJXjQZ2t">
+              <img class="reel-thumb" src="https://drive.google.com/thumbnail?id=12XDWUft45d89RP-3MKvXj-v1vJXjQZ2t&sz=w800" alt="Music Player 6 Details UI Reel" loading="lazy" />
+              <div class="reel-overlay">
+                <span class="reel-pill">UI Motion Reel #4</span>
+                <button class="play-trigger" aria-label="Play video" onclick="loadDriveEmbed(this)">&#9654;</button>
+                <div style="font-size:0.78rem;color:#e2e8f0;">Mobile Music Player Micro-Details</div>
+              </div>
+            </div>
+            <div class="reel-meta">
+              <h3>Six UI Micro-Interaction Details That Elevate Mobile Player Reels</h3>
+              <div class="reel-links">
+                <span>MP4 · 3.6 MB</span>
+                <a href="https://drive.google.com/file/d/12XDWUft45d89RP-3MKvXj-v1vJXjQZ2t/view" target="_blank" rel="noopener">Open in Drive &#8599;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="reel-card" data-group="ui">
+            <div class="reel-frame" data-drive-id="1REaDfQyUl4r1iHRUYdkCAlDUKCGv6-Zh">
+              <img class="reel-thumb" src="https://drive.google.com/thumbnail?id=1REaDfQyUl4r1iHRUYdkCAlDUKCGv6-Zh&sz=w800" alt="Zero-Cut App Ad" loading="lazy" />
+              <div class="reel-overlay">
+                <span class="reel-pill">UI Motion Reel #5</span>
+                <button class="play-trigger" aria-label="Play video" onclick="loadDriveEmbed(this)">&#9654;</button>
+                <div style="font-size:0.78rem;color:#e2e8f0;">Zero-Cut App Ad Morph</div>
+              </div>
+            </div>
+            <div class="reel-meta">
+              <h3>Zero-Cut Continuous Motion Transition App Ad Reel</h3>
+              <div class="reel-links">
+                <span>MP4 · 1.6 MB</span>
+                <a href="https://drive.google.com/file/d/1REaDfQyUl4r1iHRUYdkCAlDUKCGv6-Zh/view" target="_blank" rel="noopener">Open in Drive &#8599;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="reel-card" data-group="ui">
+            <div class="reel-frame" data-drive-id="1dx1WyHnx1NlwsknCuHo2Gfv5iNAOrJWx">
+              <img class="reel-thumb" src="https://drive.google.com/thumbnail?id=1dx1WyHnx1NlwsknCuHo2Gfv5iNAOrJWx&sz=w800" alt="Motion Graphics Style Study" loading="lazy" />
+              <div class="reel-overlay">
+                <span class="reel-pill">UI Motion Reel #6</span>
+                <button class="play-trigger" aria-label="Play video" onclick="loadDriveEmbed(this)">&#9654;</button>
+                <div style="font-size:0.78rem;color:#e2e8f0;">High-Impact Motion Style</div>
+              </div>
+            </div>
+            <div class="reel-meta">
+              <h3>Agency Motion Graphics Editing Style Breakdown Reel</h3>
+              <div class="reel-links">
+                <span>MP4 · 1.5 MB</span>
+                <a href="https://drive.google.com/file/d/1dx1WyHnx1NlwsknCuHo2Gfv5iNAOrJWx/view" target="_blank" rel="noopener">Open in Drive &#8599;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- AI UGC AD VIDEOS (7) -->
+          <article class="reel-card" data-group="ugc">
+            <div class="reel-frame" data-drive-id="1IBbfaTfNuC8DqlLxMcHSAUg78S4_k6DN">
+              <img class="reel-thumb" src="https://drive.google.com/thumbnail?id=1IBbfaTfNuC8DqlLxMcHSAUg78S4_k6DN&sz=w800" alt="D2C Skincare Talking Head UGC" loading="lazy" />
+              <div class="reel-overlay">
+                <span class="reel-pill ugc">AI UGC Video #1 · With Face</span>
+                <button class="play-trigger" aria-label="Play video" onclick="loadDriveEmbed(this)">&#9654;</button>
+                <div style="font-size:0.78rem;color:#e2e8f0;">D2C Talking-Head Skincare Application</div>
+              </div>
+            </div>
+            <div class="reel-meta">
+              <h3>D2C Founders Skincare Application — Talking-Head UGC Ad</h3>
+              <div class="reel-links">
+                <span>MP4 · 9.7 MB</span>
+                <a href="https://drive.google.com/file/d/1IBbfaTfNuC8DqlLxMcHSAUg78S4_k6DN/view" target="_blank" rel="noopener">Open in Drive &#8599;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="reel-card" data-group="ugc">
+            <div class="reel-frame" data-drive-id="1NM9eeKAe8UdTv9OgFyl5RmZkfUVfroJE">
+              <img class="reel-thumb" src="https://drive.google.com/thumbnail?id=1NM9eeKAe8UdTv9OgFyl5RmZkfUVfroJE&sz=w800" alt="20 Second AI Bathroom Serum UGC" loading="lazy" />
+              <div class="reel-overlay">
+                <span class="reel-pill ugc">AI UGC Video #2 · With Face</span>
+                <button class="play-trigger" aria-label="Play video" onclick="loadDriveEmbed(this)">&#9654;</button>
+                <div style="font-size:0.78rem;color:#e2e8f0;">20s No-Studio Serum Bathroom UGC</div>
+              </div>
+            </div>
+            <div class="reel-meta">
+              <h3>AI Bathroom Serum Holding Shot — Talking-Head UGC (Zero Studio)</h3>
+              <div class="reel-links">
+                <span>MP4 · 1.4 MB</span>
+                <a href="https://drive.google.com/file/d/1NM9eeKAe8UdTv9OgFyl5RmZkfUVfroJE/view" target="_blank" rel="noopener">Open in Drive &#8599;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="reel-card" data-group="ugc">
+            <div class="reel-frame" data-drive-id="1u5vYH_p5Cs27buIWF_k2QB-t4AmvsvIh">
+              <img class="reel-thumb" src="https://drive.google.com/thumbnail?id=1u5vYH_p5Cs27buIWF_k2QB-t4AmvsvIh&sz=w800" alt="Golden Hour Outdoor Serum UGC" loading="lazy" />
+              <div class="reel-overlay">
+                <span class="reel-pill ugc">AI UGC Video #3 · With Face</span>
+                <button class="play-trigger" aria-label="Play video" onclick="loadDriveEmbed(this)">&#9654;</button>
+                <div style="font-size:0.78rem;color:#e2e8f0;">Orange Grove Golden Hour UGC</div>
+              </div>
+            </div>
+            <div class="reel-meta">
+              <h3>Orange Grove Golden Hour — Realistic Outdoor Skincare UGC Ad</h3>
+              <div class="reel-links">
+                <span>MP4 · 4.2 MB</span>
+                <a href="https://drive.google.com/file/d/1u5vYH_p5Cs27buIWF_k2QB-t4AmvsvIh/view" target="_blank" rel="noopener">Open in Drive &#8599;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="reel-card" data-group="ugc">
+            <div class="reel-frame" data-drive-id="1fOWzoRBFQzgJPO-oMUC1sIdo4HDyqz1f">
+              <img class="reel-thumb" src="https://drive.google.com/thumbnail?id=1fOWzoRBFQzgJPO-oMUC1sIdo4HDyqz1f&sz=w800" alt="Natural Skin Close-Up AI UGC" loading="lazy" />
+              <div class="reel-overlay">
+                <span class="reel-pill ugc">AI UGC Video #4</span>
+                <button class="play-trigger" aria-label="Play video" onclick="loadDriveEmbed(this)">&#9654;</button>
+                <div style="font-size:0.78rem;color:#e2e8f0;">Close-Up Natural Texture UGC</div>
+              </div>
+            </div>
+            <div class="reel-meta">
+              <h3>Natural Non-Plastic Skin Texture Close-Up UGC Prompt Result</h3>
+              <div class="reel-links">
+                <span>MP4 · 1.1 MB</span>
+                <a href="https://drive.google.com/file/d/1fOWzoRBFQzgJPO-oMUC1sIdo4HDyqz1f/view" target="_blank" rel="noopener">Open in Drive &#8599;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="reel-card" data-group="ugc">
+            <div class="reel-frame" data-drive-id="1Zo8fVsx6rL4YOAndfqOZcVG0m3w6LM0e">
+              <img class="reel-thumb" src="https://drive.google.com/thumbnail?id=1Zo8fVsx6rL4YOAndfqOZcVG0m3w6LM0e&sz=w800" alt="Fashion Accessory UGC Ad" loading="lazy" />
+              <div class="reel-overlay">
+                <span class="reel-pill ugc">AI UGC Video #5</span>
+                <button class="play-trigger" aria-label="Play video" onclick="loadDriveEmbed(this)">&#9654;</button>
+                <div style="font-size:0.78rem;color:#e2e8f0;">Fashion &amp; Accessory Brand Clip</div>
+              </div>
+            </div>
+            <div class="reel-meta">
+              <h3>Fashion &amp; Handbag Lifestyle Commercial UGC Prompt Output</h3>
+              <div class="reel-links">
+                <span>MP4 · 1.5 MB</span>
+                <a href="https://drive.google.com/file/d/1Zo8fVsx6rL4YOAndfqOZcVG0m3w6LM0e/view" target="_blank" rel="noopener">Open in Drive &#8599;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="reel-card" data-group="ugc">
+            <div class="reel-frame" data-drive-id="1Ztx4fVfe5hhcydkMu8OnjLKuedVhkK0S">
+              <img class="reel-thumb" src="https://drive.google.com/thumbnail?id=1Ztx4fVfe5hhcydkMu8OnjLKuedVhkK0S&sz=w800" alt="Water Droplet Skincare UGC" loading="lazy" />
+              <div class="reel-overlay">
+                <span class="reel-pill ugc">AI UGC Video #6</span>
+                <button class="play-trigger" aria-label="Play video" onclick="loadDriveEmbed(this)">&#9654;</button>
+                <div style="font-size:0.78rem;color:#e2e8f0;">Skincare Product Droplet Hook</div>
+              </div>
+            </div>
+            <div class="reel-meta">
+              <h3>High-Retention Skincare Water-Droplet Hook UGC Commercial</h3>
+              <div class="reel-links">
+                <span>MP4 · 907 KB</span>
+                <a href="https://drive.google.com/file/d/1Ztx4fVfe5hhcydkMu8OnjLKuedVhkK0S/view" target="_blank" rel="noopener">Open in Drive &#8599;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="reel-card" data-group="ugc">
+            <div class="reel-frame" data-drive-id="1qJwAUNW0FknyfMwOw8z14dFM6CXCiK7_">
+              <img class="reel-thumb" src="https://drive.google.com/thumbnail?id=1qJwAUNW0FknyfMwOw8z14dFM6CXCiK7_&sz=w800" alt="Beauty Brand Cinematic UGC" loading="lazy" />
+              <div class="reel-overlay">
+                <span class="reel-pill ugc">AI UGC Video #7</span>
+                <button class="play-trigger" aria-label="Play video" onclick="loadDriveEmbed(this)">&#9654;</button>
+                <div style="font-size:0.78rem;color:#e2e8f0;">Cinematic Beauty Brand Ad</div>
+              </div>
+            </div>
+            <div class="reel-meta">
+              <h3>AI-Generated Cinematic Beauty Product Ad Prompt Showcase</h3>
+              <div class="reel-links">
+                <span>MP4 · 2.7 MB</span>
+                <a href="https://drive.google.com/file/d/1qJwAUNW0FknyfMwOw8z14dFM6CXCiK7_/view" target="_blank" rel="noopener">Open in Drive &#8599;</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p style="text-align:center;margin-top:22px;font-size:0.9rem;color:var(--muted);">
+          Also check our 22s rendered Shorts sample on <a href="https://youtube.com/shorts/EXpijohQKcU" target="_blank" rel="noopener" style="color:var(--accent);font-weight:700;">YouTube Shorts &#8599;</a> or browse the full shared <a href="https://drive.google.com/drive/folders/1rkqm7jCn6a5VhBQxAO7Yy-1qB2tFL0Vr" target="_blank" rel="noopener" style="color:var(--accent);font-weight:700;">Google Drive Folder &#8599;</a>.
+        </p>
+      </div>
+    </section>
+
+    <section id="whats-inside">
+      <div class="wrap">
+        <h2>Everything Inside Your $12 Download</h2>
+        <p class="section-lead">Built so you understand both how to set up an automated UI Video Agent AND how to generate realistic UGC ad hooks immediately.</p>
         <div class="grid-3">
           <div class="card">
-            <h3>Remotion 9:16 UI Component</h3>
-            <p>Full source for <code>EditorialUIReel.jsx</code>: animated browser cards, cursor-click ripples, metric counters, and smooth 30 fps MP4 rendering.</p>
+            <div class="card-badge">Core Module 01</div>
+            <h3>UI Video Agent Setup Guide</h3>
+            <p>Step-by-step instructions + copy-paste <code>SKILL.md</code> / <code>.cursorrules</code> system prompt so Antigravity, Claude Code, or Cursor writes 4-beat JSON presets and renders Reels for you.</p>
           </div>
           <div class="card">
-            <h3>Edge-TTS + Karaoke Captions</h3>
-            <p>Automated <code>render.mjs</code> captures exact <code>100ns</code> WordBoundary timestamps from neural TTS and renders highlighted yellow-pill captions plus <code>.srt</code>.</p>
+            <div class="card-badge">Core Module 02</div>
+            <h3>50 UGC Ad Prompts (JSON + Text)</h3>
+            <p>50 structured prompts covering SaaS, E-Commerce/Beauty, Digital Planners, AI Workflows &amp; Agencies — formatted as both machine-ready <code>.json</code> and plain copy-paste text.</p>
           </div>
           <div class="card">
-            <h3>8 CC0 UI SFX + Broadcast Audio</h3>
-            <p>Bundled click, whoosh, chime, and bass-hit <code>.ogg</code> files mastered automatically to <code>-16 LUFS</code> at <code>48 kHz</code> with safe headroom.</p>
+            <div class="card-badge">Core Module 03</div>
+            <h3>Local Remotion + Edge-TTS Engine</h3>
+            <p>Full source code for <code>EditorialUIReel.jsx</code> and <code>render.mjs</code>: 100ns word-boundary yellow captions, animated macOS cards, ephemeral port lock, and <code>.srt</code> output.</p>
           </div>
           <div class="card">
-            <h3>30 Viral 4-Beat Hook Templates</h3>
-            <p>Ready JSON presets structured around Hook, UI Workflow Proof, Value Anchor, and Clear CTA for Shorts, Reels, and X.</p>
+            <div class="card-badge">Audio &amp; Polish</div>
+            <h3>8 CC0 SFX + 48 kHz Mastering Fix</h3>
+            <p>Includes 8 royalty-free UI sounds plus our FFmpeg <code>loudnorm + aresample=48000</code> fix eliminating metallic ringing while leveling output to <code>-16 LUFS</code>.</p>
           </div>
           <div class="card">
+            <div class="card-badge">Copywriting Vault</div>
+            <h3>30 Tested 4-Beat Reel Hooks</h3>
+            <p>Hook → UI Proof → Cost Breakdown → CTA templates ready across tech, creator economy, productivity, and SaaS marketing niches.</p>
+          </div>
+          <div class="card">
+            <div class="card-badge">Rights &amp; Safety</div>
             <h3>Commercial Client License</h3>
-            <p>Use rendered videos across unlimited personal channels or client promo deliverables without attribution fees or watermarks.</p>
-          </div>
-          <div class="card">
-            <h3>Open-Source Fixes Included</h3>
-            <p>Uses ephemeral port binding (avoiding <code>localhost:3000</code> collisions) and fixes FFmpeg <code>loudnorm</code> 96 kHz metallic ringing.</p>
+            <p>Create unlimited videos for your own channels or sell custom motion reels to paying freelance clients without recurring subscriptions or watermarks.</p>
           </div>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <section>
-        <h2>Monthly Cloud Stack vs. Local Studio</h2>
-        <p class="section-lead">Own the code and render directly on Windows, macOS, or Linux.</p>
-        <div class="compare">
-          <table>
-            <thead>
-              <tr>
-                <th>Capability</th>
-                <th>Typical Cloud Video Stack (~$79/mo)</th>
-                <th>Viral UI Reels Studio ($29 One-Time)</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>Voiceover + Word Sync</td>
-                <td>Per-character monthly credits</td>
-                <td class="good">$0/mo local Edge-TTS WordBoundary engine</td>
-              </tr>
-              <tr>
-                <td>UI Cursor Animations</td>
-                <td>Manual keyframing in timeline editors</td>
-                <td class="good">Automated 4-beat JSON-to-Remotion preset</td>
-              </tr>
-              <tr>
-                <td>Audio Mastering</td>
-                <td>Manual normalization or tinny exports</td>
-                <td class="good">Automatic -16 LUFS, 48 kHz AAC pipeline</td>
-              </tr>
-              <tr>
-                <td>Long-Term Cost</td>
-                <td>$948/year recurring</td>
-                <td class="good">$20.30 once with code LAUNCH30</td>
-              </tr>
-            </tbody>
-          </table>
+    <section>
+      <div class="wrap">
+        <h2>Inside the 50 UGC Ad Video Prompts (JSON + Text Format)</h2>
+        <p class="section-lead">Each prompt includes exact handheld iPhone framing, natural lighting cues, spoken VO timing, UI cutaway trigger, and CTA.</p>
+        <div class="prompt-split">
+          <div class="code-box">{
+  "id": 32,
+  "category": "Creator &amp; AI Automation",
+  "title": "4s Human UGC Hook -> 18s UI Proof",
+  "aspect_ratio": "9:16",
+  "hook_3s": "Pure UGC lacks proof. Pure screen recordings get skipped.",
+  "ai_video_prompt_text": "Handheld 9:16 selfie opening line, bright desk window light, natural skin texture, snapping cleanly into sharp UI animation...",
+  "ui_motion_cutaway_cue": "Timeline bar showing seamless UGC-to-UI cut seam",
+  "cta": "Get both tools in one $12 launch kit."
+}</div>
+          <div class="code-box">## Prompt #32 (Copy-Paste Text Format)
+
+- Hook (0-3s): "Pure UGC lacks proof. Pure screen recordings get skipped."
+- Video Prompt: Handheld 9:16 selfie opening line, natural desk
+  lighting, zero studio gloss, natural voice rhythm.
+- Voiceover: "Hook attention in four seconds with an authentic face
+  clip from our fifty-pack, then cut straight into crisp Remotion UI motion."
+- On-Screen Captions:
+  [ 0-4s: UGC Face Hook ] -> [ 4-22s: UI Motion Proof ]</div>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <section id="ffmpeg-fix">
-        <h2>Free Open-Source Fix: Why FFmpeg <code>loudnorm</code> Sounds Metallic</h2>
-        <p class="section-lead">Included free in our GitHub starter repository: force <code>aresample=48000</code> right after <code>loudnorm</code> so AAC encoders do not lock onto 96 kHz internal upsampling.</p>
-        <div class="code-box">ffmpeg -y -i input.mp4 -c:v copy \<br>&nbsp;&nbsp;-af "loudnorm=I=-16:TP=-4.5:LRA=11,aresample=48000" \<br>&nbsp;&nbsp;-ar 48000 -c:a aac -b:a 192k output_mastered.mp4</div>
-      </section>
+    <section id="free-bonuses">
+      <div class="wrap">
+        <h2>Plus 3 Free Bonus Digital Bundles Included ($0 Access)</h2>
+        <p class="section-lead">All three creator &amp; business bundles below are completely free (`$0+`) and linked right inside your Gumroad download too.</p>
+        <div class="grid-3">
+          <div class="bonus-card">
+            <div>
+              <span class="free-tag">FREE BONUS #1 · $0 VALUE GIFT</span>
+              <h3 style="margin-top:12px;">Ultimate 2026–2027 Life &amp; Business Planner Bundle (25-in-1)</h3>
+              <p style="font-size:0.9rem;color:var(--muted);margin-top:8px;">Includes PLR + MRR rights so you can organize 2026–2027 launches or customize and resell planner assets.</p>
+            </div>
+            <a class="bonus-link" href="https://sarvan20.gumroad.com/l/gyluy" target="_blank" rel="noopener">Claim Free Bonus #1 &#8599;</a>
+          </div>
 
-      <section id="free-planner">
-        <div class="lead-box">
+          <div class="bonus-card">
+            <div>
+              <span class="free-tag">FREE BONUS #2 · $0 VALUE GIFT</span>
+              <h3 style="margin-top:12px;">PREMIUM ALL IN ONE BUNDLE</h3>
+              <p style="font-size:0.9rem;color:var(--muted);margin-top:8px;">Multi-purpose creator digital assets bundle free to download anytime via Gumroad `$0+` access.</p>
+            </div>
+            <a class="bonus-link" href="https://sarvan20.gumroad.com/l/kpbmp" target="_blank" rel="noopener">Claim Free Bonus #2 &#8599;</a>
+          </div>
+
+          <div class="bonus-card">
+            <div>
+              <span class="free-tag">FREE BONUS #3 · $0 VALUE GIFT</span>
+              <h3 style="margin-top:12px;">MEGA KIDS LEARNING BUNDLE (6000+ Worksheets)</h3>
+              <p style="font-size:0.9rem;color:var(--muted);margin-top:8px;">Over 6,000 printable educational worksheets included completely free as your third bonus pack.</p>
+            </div>
+            <a class="bonus-link" href="https://sarvan20.gumroad.com/l/ljaark" target="_blank" rel="noopener">Claim Free Bonus #3 &#8599;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="face-showcase">
+      <div class="wrap">
+        <h2>Talking-Head UGC &amp; Creator Showcase (With Real Video Faces)</h2>
+        <p class="section-lead">Preview real talking-head UGC ad styles straight from our Drive folder — see how natural lighting, face framing, and product hooks hold attention before cutting to UI proof.</p>
+        <div class="face-grid">
+          <article class="face-card">
+            <div class="face-header">
+              <img class="face-avatar" src="https://drive.google.com/thumbnail?id=1IBbfaTfNuC8DqlLxMcHSAUg78S4_k6DN&sz=w400" alt="D2C Skincare Creator Face Frame" loading="lazy" />
+              <div>
+                <div class="face-name">D2C Application Hook (Demo)</div>
+                <div class="face-role">Real Talking-Head Drive Clip #1</div>
+              </div>
+            </div>
+            <div class="face-quote">
+              "Demonstrates relatable eye-level application framing, clear audio pacing, and direct camera trust before transitioning into product benefit callouts."
+            </div>
+            <a class="face-watch" href="https://drive.google.com/file/d/1IBbfaTfNuC8DqlLxMcHSAUg78S4_k6DN/view" target="_blank" rel="noopener">Watch Talking-Head Video (9.7 MB) &#9654;</a>
+          </article>
+
+          <article class="face-card">
+            <div class="face-header">
+              <img class="face-avatar" src="https://drive.google.com/thumbnail?id=1NM9eeKAe8UdTv9OgFyl5RmZkfUVfroJE&sz=w400" alt="Bathroom Serum Creator Face Frame" loading="lazy" />
+              <div>
+                <div class="face-name">20s No-Studio Serum Ad (Demo)</div>
+                <div class="face-role">Real Talking-Head Drive Clip #2</div>
+              </div>
+            </div>
+            <div class="face-quote">
+              "Shows how handheld bathroom lighting and holding the product at chin height keeps retention high without cameras, models, or shipping studio gear."
+            </div>
+            <a class="face-watch" href="https://drive.google.com/file/d/1NM9eeKAe8UdTv9OgFyl5RmZkfUVfroJE/view" target="_blank" rel="noopener">Watch Talking-Head Video (1.4 MB) &#9654;</a>
+          </article>
+
+          <article class="face-card">
+            <div class="face-header">
+              <img class="face-avatar" src="https://drive.google.com/thumbnail?id=1u5vYH_p5Cs27buIWF_k2QB-t4AmvsvIh&sz=w400" alt="Outdoor Skincare Creator Face Frame" loading="lazy" />
+              <div>
+                <div class="face-name">Golden Hour Lifestyle Hook (Demo)</div>
+                <div class="face-role">Real Talking-Head Drive Clip #3</div>
+              </div>
+            </div>
+            <div class="face-quote">
+              "Generated using the exact structured camera, sun-flare, and natural pore texture rules packaged inside our 50-prompt JSON + Text library."
+            </div>
+            <a class="face-watch" href="https://drive.google.com/file/d/1u5vYH_p5Cs27buIWF_k2QB-t4AmvsvIh/view" target="_blank" rel="noopener">Watch Talking-Head Video (4.2 MB) &#9654;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="offer-box">
           <div>
-            <h3>Free Bonus ($0+): 2026–2027 Digital Creator &amp; Business Planner</h3>
-            <p>Grab the 19-page hyperlinked A4 PDF + Notion/Google Sheets CSV tracker with a 30-day Reels Launch Sprint board and 5 copy-paste hooks completely free.</p>
+            <h2 style="text-align:left;margin-bottom:14px;">Start Building UI Reels &amp; UGC Ads Today</h2>
+            <ul class="offer-list">
+              <li>&#10003; Step-by-Step <strong>UI Video Agent Setup Guide</strong> (`SKILL.md` + JSON schema)</li>
+              <li>&#10003; Full <strong>Remotion + Edge-TTS + FFmpeg 48 kHz Engine</strong></li>
+              <li>&#10003; <strong>50 Ready-Made UGC Ad Video Prompts</strong> (`JSON + Text`)</li>
+              <li>&#10003; <strong>30 Tested Viral Hooks + 8 CC0 UI SFX + Commercial License</strong></li>
+              <li>&#10003; <strong>3 Free Bonus Bundles Included</strong> (`$0` instant claim inside)</li>
+            </ul>
           </div>
-          <a class="btn btn-primary" href="https://sarvan20.gumroad.com/l/2026-2027-creator-planner" target="_blank" rel="noopener">
-            Download Free Planner ($0+)
-          </a>
+          <div class="offer-price-card">
+            <div style="font-size:0.85rem;color:var(--green);font-weight:700;">LIMITED LAUNCH PRICE</div>
+            <div class="big-price"><span class="strike">$29</span>$12</div>
+            <p style="font-size:0.86rem;color:var(--muted);margin-bottom:18px;">One-time payment · Instant ZIP download · 7-Day Guarantee</p>
+            <a class="btn btn-primary" style="width:100%;" href="https://sarvan20.gumroad.com/l/viral-ui-reels-studio" target="_blank" rel="noopener">
+              Download Now on Gumroad — $12
+            </a>
+          </div>
         </div>
-      </section>
-    </main>
+      </div>
+    </section>
 
-    <footer>
-      <div>
-        <strong>Viral UI Reels Studio</strong> • Built for indie founders &amp; video creators.<br />
-        <a href="https://sarvan20.gumroad.com/l/viral-ui-reels-studio" target="_blank" rel="noopener">Gumroad Store</a> ·
-        <a href="https://github.com/sarvansharma9653-jpg/viral-ui-reels-starter" target="_blank" rel="noopener">GitHub Repo</a> ·
-        <a href="https://sarvan20.gumroad.com/l/2026-2027-creator-planner" target="_blank" rel="noopener">Free 2027 Planner</a>
+    <section>
+      <div class="wrap">
+        <h2>Frequently Asked Questions</h2>
+        <p class="section-lead">Everything you need to know before downloading.</p>
+        <div class="faq-list">
+          <details open>
+            <summary>What exactly do I get for $12?</summary>
+            <p>You get the complete ZIP archive containing the UI Video Agent Setup Guide (`05_UI_REELS_AGENT_SETUP_GUIDE.md`), all 50 Ready-Made UGC Ad Video Prompts in both `.json` and `.md/.txt` formats, the standalone Remotion + Edge-TTS + FFmpeg rendering engine, 30 viral hook templates, 8 CC0 UI SFX, Commercial License, plus free access links to all 3 bonus digital bundles.</p>
+          </details>
+          <details>
+            <summary>Do I need to pay for CapCut, ElevenLabs, or monthly video subscriptions?</summary>
+            <p>No for the UI Motion Reel pipeline: the agent workflow uses open-source Remotion, free Microsoft Edge neural voices (`msedge-tts`), and local FFmpeg—zero recurring monthly fees. For generating the AI talking-head UGC clips from the 50 prompts, you can paste the JSON or text prompts into Veo, Kling, Sora, Runway, or record directly on your phone.</p>
+          </details>
+          <details>
+            <summary>How do I get the 3 Free Bonus Bundles?</summary>
+            <p>Their direct claim links are right on this page above AND inside the Gumroad Content receipt immediately after checkout (`$0+` free download).</p>
+          </details>
+        </div>
       </div>
-      <div>
-        <a href="https://fazier.com" target="_blank"><img src="https://fazier.com/api/v1//public/badges/launch_badges.svg?badge_type=launched&theme=light" width=120 alt="Launched on Fazier badge" /></a>
-      </div>
-    </footer>
-  </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <div>
+      <strong>UI Video Agent + 50 UGC Ad Prompts</strong> · Built by Sarvan Sharma<br />
+      <a href="https://sarvan20.gumroad.com/l/viral-ui-reels-studio" target="_blank" rel="noopener">Gumroad Store ($12)</a> ·
+      <a href="https://github.com/sarvansharma9653-jpg/viral-ui-reels-starter" target="_blank" rel="noopener">GitHub Repo</a> ·
+      <a href="https://drive.google.com/drive/folders/1rkqm7jCn6a5VhBQxAO7Yy-1qB2tFL0Vr" target="_blank" rel="noopener">Video Samples Drive</a>
+    </div>
+    <div>
+      <a href="https://fazier.com" target="_blank" rel="noopener"><img src="https://fazier.com/api/v1//public/badges/launch_badges.svg?badge_type=launched&theme=light" width="120" alt="Launched on Fazier badge" /></a>
+    </div>
+  </footer>
+
+  <script>
+    function loadDriveEmbed(btn) {
+      const frame = btn.closest('.reel-frame');
+      const id = frame.getAttribute('data-drive-id');
+      if (!id) return;
+      frame.innerHTML = '<iframe src="https://drive.google.com/file/d/' + id + '/preview" allow="autoplay; encrypted-media" allowfullscreen title="Google Drive Video Player"></iframe>';
+    }
+
+    function filterReels(group, btn) {
+      document.querySelectorAll('.tab-btn').forEach(function (el) {
+        el.classList.remove('active');
+      });
+      btn.classList.add('active');
+      document.querySelectorAll('.reel-card').forEach(function (card) {
+        if (group === 'all' || card.getAttribute('data-group') === group) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    }
+  </script>
 </body>
 </html>
